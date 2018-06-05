@@ -10,17 +10,17 @@ By installing Open Any File, the App will analyze, receive, and collect the foll
 | ---------- | ----------- |
 |Install App	|Record an event when the user installs the app|
 |Start App	|Record an event when the user installs the app|
-|Start App by Double Click Associate File	|Record an event if the App is launched by double clicking an associated file|
-|Click Main page select File Button	|Record an event when selecting file from Open Any File main page|
-|on Main page Drag File	|Record an event when a file is dragged into Open Any File main page|
+|Start App by Double Click Associated File	|Record an event if the App is launched by double clicking an associated file|
+|Click File Button on Main page 	|Record an event when selecting file from Open Any File main page|
+|Drag File onto the main page 	|Record an event when a file is dragged onto Open Any File main page|
 |Choose Open Any File On the right context menu	|Record an event if Open Any File is launched from the right context menu|
 |FileInfo of browsed files	|Record an event when the user clicks the “Datail” button to view detail information|
-|Preview the file content	|Record an event when the users try to preview a file, including the file extension, if the file can be opened|
-|Preview Video exceed maximum size	|Record an event if the video file size exceed the maximum size|
-|Preview Other format file exceed maximum	|Record an event if other format file size exceed the maximum size|
-|Click Download App button	|Record an event if there is download button on the unrecognized file page and the users click the button|
-|click ads close button	|Record an event if the users close the ads banner
-|click ads button link 	|Record an event if the users click the “download” button on the ads banner
-|Load Zip file	|Record an event if the user try to open a zip file, including the open result and file extension
-|extract Zip file	|Record an event if the users try to unzip a zip file, including the unzip result and file extension|
+|Preview the file content	|Record an event when the user tries to preview a file, including the file extension, if the file can be opened|
+|Preview Video exceed maximum size	|Record an event if the video file size exceeds the maximum size|
+|Preview Other format file exceed maximum	|Record an event if other format file size exceeds the maximum size|
+|Click Download App button	|Record an event if there is a download button on the unrecognized file page and the user clicks the button|
+|click ads close button	|Record an event if the user closes the ads banner|
+|click ads button	|Record an event if the user clicks the “download” button on the ads banner
+|Load Zip file	|Record an event if the user tries to open a zip file, including the open result and file extension|
+|extract Zip file	|Record an event if the user tries to unzip a zip file, including the unzip result and file extension|
 
