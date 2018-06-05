@@ -8,6 +8,9 @@ By installing Open Any File, the App will analyze, receive, and collect the foll
 
 |COLLECTED DATA|Description|
 | ---------- | ----------- |
+|device ID | to identify a unique customer|
+|Operating system|the operating system information, like x86 or x64, os version|
+|public IP|to identify where the customer comes from|
 |Install App	|Record an event when the user installs the app|
 |Start App	|Record an event when the user installs the app|
 |Start App by Double Click Associated File	|Record an event if the App is launched by double clicking an associated file|
