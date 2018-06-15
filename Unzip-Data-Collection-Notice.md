@@ -1,10 +1,15 @@
 ## SUMMARY
-Open Any Files is a universal file opener for Windows that allows you to open a wide variety of file types and view the contents of them. In order to develop and improve product and service experience, Open Any File collects and analyzes user behavior information inside the app. All these information is not personal identifiable according to the Privacy Policy.
+Unzip is a free tool to compress or extract archive files，which supports all common formats like Zip,RAR,7z,GZ,Tar,Gzip and more. It also lets you browse the contents of archived files and preview files directly even without extract.
 
-Note: If you do not want to allow Open Any File to collect any personal data, do not install 
+Feature List：
+1. High-speed compression and extraction
+2. Multiple language support
+3. Preview files directly without extraction
+
+Note: If you do not want to allow Unzip to collect any personal data, do not install 
 
 ## DETAILS
-By installing Open Any File, the App will analyze, receive, and collect the following information:
+By installing Unzip, the App will analyze, receive, and collect the following information:
 
 |COLLECTED DATA|Description|
 | ---------- | ----------- |
