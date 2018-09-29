@@ -13,16 +13,25 @@ By installing Dr. Unarchiver, the App will analyze, receive, and collect the fol
 
 |COLLECTED DATA|Description|
 | ---------- | ----------- |
-|device ID | to identify a unique customer|
-|Operating system|the operating system information, like x86 or x64, OS version|
-|public IP|to identify where the customer comes from|
+|Crash info | Crash stack trace|
+|UUID| To idenfity which PC is using Dr. Unarchiver |
+|Operating language| The operating system language, like en-us|
+|Operating system|The operating system information, like x86 or x64, OS version|
+|Public IP|To identify where the customer comes from|
 |Launch Dr. Unarchiver by right context menu|Open a zip package by the right context menu|
-|Click "Open Archive"|Record an event when the user clicks "Open Archive" button|
-|Click extract all button|Record an event when the user clicks "Extract All" button|
-|Extract the selected folder|Record an event when the user extracts the selected folder from the right context menu|
-|Extract the selected file|Record an event when the user extracts the selected file from the right context menu|
-|Click "Compress" button|Record an event when the user clicks "Compress" button|
-|Cancel during extract progress|Record an event when the user cancels the extraction progress|
-|Cancel during zip progress|Record an event when the user cancels the zip progress|
 |Install App	|Record an event when the user installs the app|
 |Start App	|Record an event when the user installs the app|
+|Load Archive failed info| Record an exception message of loading archive|
+|Preview file failed info| Record result of preview action and file path in the archive when preview failed |
+|Clear preview temp folder exception message| Record an exception message when clear preview temp folder failed|
+|Security Extract event| Record an event when user click Secrurity Extract button|
+|Feedback event| Record an event when user click Feedback button|
+|Rating event| Record an event when user clikc Rating button|
+|Http request timeout event| Record an event contains url when http send failed|
+|Open archive failed info| Record the result of open archive when open an archive failed|
+|Get archive stream failed info| Record archive name and exception message when get archive stream failed|
+|Extract archive failed info| Record archive name and exception message when extract archive failed|
+|Get show feedback config failed| Record an exception info when get show feedback cofig failed|
+|Advertisement event| Record an event contains which button is clicked when user click any button of advertisement  |
+|Like or dislike event| Record an event contains which button is clicked when user click any button of like or dislike dialog|
+|Rating event| Record an event contains which button is clicked when user click any button of rating dialog|
