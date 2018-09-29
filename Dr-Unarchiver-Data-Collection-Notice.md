@@ -15,8 +15,8 @@ By installing Dr. Unarchiver, the App will analyze, receive, and collect the fol
 | ---------- | ----------- |
 |Install App	|Record an event when the user installs the app|
 |Start App	|Record an event when the user starts the app|
-|Crash info | Crash stack trace|
 |UUID| To idenfity which PC is using Dr. Unarchiver |
+|Crash info | Crash stack trace|
 |Operating system language| The operating system language, like en-us|
 |Operating system|The operating system information, like x86 or x64, OS version|
 |Public IP|To identify where the customer comes from|
