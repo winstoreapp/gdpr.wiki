@@ -13,25 +13,25 @@ By installing Dr. Unarchiver, the App will analyze, receive, and collect the fol
 
 |COLLECTED DATA|Description|
 | ---------- | ----------- |
+|Install App	|Record an event when the user installs the app|
+|Start App	|Record an event when the user starts the app|
 |Crash info | Crash stack trace|
 |UUID| To idenfity which PC is using Dr. Unarchiver |
-|Operating language| The operating system language, like en-us|
+|Operating system language| The operating system language, like en-us|
 |Operating system|The operating system information, like x86 or x64, OS version|
 |Public IP|To identify where the customer comes from|
 |Launch Dr. Unarchiver by right context menu|Open a zip package by the right context menu|
-|Install App	|Record an event when the user installs the app|
-|Start App	|Record an event when the user installs the app|
 |Load Archive failed info| Record an exception message of loading archive|
 |Preview file failed info| Record result of preview action and file path in the archive when preview failed |
 |Clear preview temp folder exception message| Record an exception message when clear preview temp folder failed|
 |Security Extract event| Record an event when user click Secrurity Extract button|
 |Feedback event| Record an event when user click Feedback button|
-|Rating event| Record an event when user clikc Rating button|
-|Http request timeout event| Record an event contains url when http send failed|
-|Open archive failed info| Record the result of open archive when open an archive failed|
+|Rating event| Record an event when user click Rating button|
+|Http request timeout event| Record an event including the URL if http request to the backend failed|
+|Open archive failed info| Record the result when open an archive failed|
 |Get archive stream failed info| Record archive name and exception message when get archive stream failed|
 |Extract archive failed info| Record archive name and exception message when extract archive failed|
 |Get show feedback config failed| Record an exception info when get show feedback cofig failed|
-|Advertisement event| Record an event contains which button is clicked when user click any button of advertisement  |
-|Like or dislike event| Record an event contains which button is clicked when user click any button of like or dislike dialog|
-|Rating event| Record an event contains which button is clicked when user click any button of rating dialog|
+|Advertisement event| Record an event when user click any button of advertisement  |
+|Like or dislike event| Record an event when user click any button of like or dislike dialog|
+|Rating event| Record an event when user click any button of rating dialog|
